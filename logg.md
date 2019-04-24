@@ -11,3 +11,12 @@ Har lärt mig mer om treesort och förstår hur det fungerar. Sedan har jag lär
 Det jag inte förstår är ORM, och hur jag sätta upp en grund för det. 
 
 Vill lära mig ORM :)
+
+## 24-04-2019
+Idag kom jag igång med att skapa min egna ORM, fick lite hjälpa av Victor för han har gjort detta innan. 
+
+Det jag lärt mig ät mer om hur det fungerar under huven, sedan mer syftet av det. Aldrig tänkt på varför men ja blir ju gaaaanska mycket smidigare mer ORM :) 
+
+Det jag inte förstår är alla delar som behövs. Vet inte riktigt vart man ska börja och det ska struktureras.
+
+Det jag vill lära mig mer om är YARdoc för har inte börjat med det än  
