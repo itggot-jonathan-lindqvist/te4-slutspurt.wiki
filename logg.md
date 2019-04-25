@@ -20,3 +20,12 @@ Det jag lärt mig ät mer om hur det fungerar under huven, sedan mer syftet av d
 Det jag inte förstår är alla delar som behövs. Vet inte riktigt vart man ska börja och det ska struktureras.
 
 Det jag vill lära mig mer om är YARdoc för har inte börjat med det än  
+
+## 25-04-2019
+Jobbade vidare med ORM, skrev om en del för att fatta det lilla jag gjort.
+
+Lärt mig om hur ORM bör fungera och nu hur min kod fungerar.
+
+Förstår inte sequel fungerar riktigt, får bara läsa dokumentationen mer.
+
+Återigen YARdoc :)
