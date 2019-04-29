@@ -29,3 +29,12 @@ Lärt mig om hur ORM bör fungera och nu hur min kod fungerar.
 Förstår inte sequel fungerar riktigt, får bara läsa dokumentationen mer.
 
 Återigen YARdoc :)
+
+## 26-04-2019
+Jag hade problem med att skapa en connection till databasen, först försökte jag starta en docker-compose men vet inte varför det inte funkade, sen testade bara att kö docker run men fick inte det att funka heller. Så jag bara skapa en på datorn istället.
+
+Hade glömt av hur man gjorde det så lärde mig det igen :)
+
+Jag förstår inte varför jag inte kunde få docker att fungera med postgres.
+
+Jag vill lära mig det jag inte kan om ORM, liksom jag vet inte vad jag inte vet. Och vet inte vad som krävs och inte behövs.
