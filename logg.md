@@ -38,3 +38,10 @@ Hade glömt av hur man gjorde det så lärde mig det igen :)
 Jag förstår inte varför jag inte kunde få docker att fungera med postgres.
 
 Jag vill lära mig det jag inte kan om ORM, liksom jag vet inte vad jag inte vet. Och vet inte vad som krävs och inte behövs.
+
+## 29-04-2019
+Ja kopplingen till databasen "funkar" men kan inte göra något med den... Testat lite olika att ge rättigheter till databasen för olika användare. Testat att byta typer för id, från integer till serial (för hade problem med id null förut). Så det jag gjorde var att försöka lösa varför jag inte kan inserta något i databasen. Kan skapa table, men inte göra något med den. 
+
+MEr om postgres, hur det funkar lite med användare, fortfarande förvirrande. 
+
+Användare för postgres vill jag får mer förståelse av, så jag kan vara mer produktiv och använda postgres i framtiden. (för de två sista)
