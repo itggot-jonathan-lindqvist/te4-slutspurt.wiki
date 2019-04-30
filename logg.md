@@ -45,3 +45,12 @@ Ja kopplingen till databasen "funkar" men kan inte göra något med den... Testa
 MEr om postgres, hur det funkar lite med användare, fortfarande förvirrande. 
 
 Användare för postgres vill jag får mer förståelse av, så jag kan vara mer produktiv och använda postgres i framtiden. (för de två sista)
+
+## 30-04-2019
+Kort dag ju, så jag löste typ mitt databas problem. PÅ något vänster har min användare som inte ska ha tillgång till databasen. Kan skriva grejer till databasen men lite svårt att hämta datan korrekt.
+
+Mer om sequel. Hur man skrver ren sql. 
+
+sequel :(
+
+sequel :D
