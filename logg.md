@@ -54,3 +54,13 @@ Mer om sequel. Hur man skrver ren sql.
 sequel :(
 
 sequel :D
+
+## 31-04-2019
+
+Snackade lite med Daniel, kom fram till att koden ska flyttas runt lite. Skapade lite problem med inserta värdena korrekt. Löste det, slutade med att det var ett fel från min sida. Glömde kanske några ' 
+
+Inte lärt mig men påmind om ren SQL igen.
+
+Vet ej :P
+
+vet ej, så sequel och yardoc
