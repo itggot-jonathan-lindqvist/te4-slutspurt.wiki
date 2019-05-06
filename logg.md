@@ -46,7 +46,7 @@ MEr om postgres, hur det funkar lite med användare, fortfarande förvirrande.
 
 Användare för postgres vill jag får mer förståelse av, så jag kan vara mer produktiv och använda postgres i framtiden. (för de två sista)
 
-## 30-04-2019
+## 2-05-2019
 Kort dag ju, så jag löste typ mitt databas problem. PÅ något vänster har min användare som inte ska ha tillgång till databasen. Kan skriva grejer till databasen men lite svårt att hämta datan korrekt.
 
 Mer om sequel. Hur man skrver ren sql. 
@@ -55,7 +55,7 @@ sequel :(
 
 sequel :D
 
-## 31-04-2019
+## 3-05-2019
 
 Snackade lite med Daniel, kom fram till att koden ska flyttas runt lite. Skapade lite problem med inserta värdena korrekt. Löste det, slutade med att det var ett fel från min sida. Glömde kanske några ' 
 
@@ -64,3 +64,12 @@ Inte lärt mig men påmind om ren SQL igen.
 Vet ej :P
 
 vet ej, så sequel och yardoc
+
+## 6-05-2019
+Jobba med find, den "funkar" men endå inte för får ingen data. (+ fredikt och daniels föreläsningar)
+
+Lärt mig om databas, dokument och graf.
+
+tidsdatabaser
+
+tidsdatabaser
