@@ -76,11 +76,11 @@ tidsdatabaser
 
 ## 7-05-2019
 
-Löste find, gjorde även klart update. 
+Löste find, gjorde även klart update. Efter det gick destroy snabbt att skapa.
 
 Återigen har jag blivit lite mer säker med ren sql. Gör fortfarande lite basic misstag.
 
 Det jag börja kolla på men inte riktigt vet hur jag ska göra än är att göra om alla funktioner så att de kan användas av alla models. 
 
 i18n 
-(gör klart delete, riktig create, sedan dokument o sedan i18n)
+(gör riktig create, sedan dokument o sedan i18n)
