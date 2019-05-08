@@ -84,3 +84,13 @@ Det jag börja kolla på men inte riktigt vet hur jag ska göra än är att gör
 
 i18n 
 (gör riktig dokument o sedan i18n)
+
+## 8-05-2019
+
+Gjorde en ny model för att se om allt fungerade som det skulle, hade en liten bugg men löste den ganska snabbt. Sedan påbörjade jag att dokumentera med YARD.
+
+Hur man använder YARD.
+
+Vet inte hur mycket jag behöver dokumentera
+
+Hur man skannar in alla filerna för YARD istället för att enbart ta en.
