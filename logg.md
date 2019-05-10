@@ -94,3 +94,23 @@ Hur man använder YARD.
 Vet inte hur mycket jag behöver dokumentera
 
 Hur man skannar in alla filerna för YARD istället för att enbart ta en.
+
+## 9-05-2019
+
+Dokumentera baseclass
+
+Hade lite problem med att få det bra och fungera helt, lite fel från min sida. 
+
+Hur mycket är det som krävs för att uppfylla kraven?
+
+Antar att det finns en heldel mer till YARD än vad jag använder det för.
+
+## 10-05-2019
+
+Blev klar med dokumenteringen och gjorde sedan i18n.
+
+HUr man använder i18n.
+
+vet ej
+
+vet ej
