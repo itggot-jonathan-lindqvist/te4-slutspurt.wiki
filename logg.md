@@ -114,3 +114,13 @@ HUr man använder i18n.
 vet ej
 
 vet ej
+
+## 13-05-2019
+
+Började skriva mitt manus för min presentation, sedan ändrade jag frågeställning lite för, den var lite för stor. Den täckte ett ganska stort område så gjorde den mer specifik. 
+
+Vej ej
+
+vet ej
+
+vet ej
