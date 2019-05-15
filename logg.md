@@ -124,3 +124,23 @@ Vej ej
 vet ej
 
 vet ej
+
+## 14-05-2019
+
+Fixade så att man inte kan SQL INJECTA, BÖRJADE KOLLA på metoder för att stoppa xss.
+
+Mer om hur man kan stoppa sql-injection
+
+vet ej
+
+xss och sql injection
+
+## 15-05-2019
+
+Fixade så att man inte kan xss
+
+Mer om hur man kan stoppa xss
+
+slim magi
+
+xss och sql injection
