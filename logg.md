@@ -144,3 +144,13 @@ Mer om hur man kan stoppa xss
 slim magi
 
 xss och sql injection
+
+## 16-05-2019
+
+Skrev på examensarbetet
+
+fler metoder för att porta kod
+
+vet ej
+
+vet ej
