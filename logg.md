@@ -154,3 +154,13 @@ fler metoder för att porta kod
 vet ej
 
 vet ej
+
+## 17-05-2019
+
+Skrev på manus
+
+fler metoder för att porta kod
+
+vet ej
+
+vet ej
